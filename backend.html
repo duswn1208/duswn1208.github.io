@@ -91,7 +91,7 @@ footer a{color:var(--accent);text-decoration:none}
 .fade-in{opacity:1;transform:none}
 @media(max-width:640px){.about-item{grid-template-columns:1fr;gap:.6rem}.nav-links{gap:12px}.nav-links a{font-size:12px}.hero{padding-top:3.5rem}}
 @media print{nav{display:none}.detail{display:block}}
-mark{background:linear-gradient(transparent 55%,#fbe38a 55%);color:inherit;padding:0 1px}
+mark{background:linear-gradient(transparent 62%,#ece7da 62%);color:inherit;padding:0 1px}
 </style>
 </head>
 <body>
@@ -112,7 +112,7 @@ mark{background:linear-gradient(transparent 55%,#fbe38a 55%);color:inherit;paddi
 <div class="timeline">
 <div class="tl-item fade-in"><div class="tl-dot current"></div><div class="tl-body"><div class="tl-header"><span class="tl-company">다우기술</span><span class="tl-period">2021.09 — 현재</span></div><div class="tl-role">백엔드 개발자 · 5인 팀 · 문자·카카오·RCS(이미지·버튼을 지원하는 차세대 문자) 대규모 웹 발송 서비스</div>
 <ul class="tl-list">
-<li><strong>2026.07 — 현재, 메일 발송 서비스 신규 개발</strong> (오픈 전, 기존 서비스 운영 병행): <mark><strong>발송 구조 개선(디스패처 도입) 제안</strong></mark>, <mark><strong>트리거 발송 모듈 아키텍처 설계</strong></mark>, Java 21·Spring Boot 3.5 기반 구성, 발송 관련 DB 스키마 설계, 메일 발송 요청 영역(본문 생성, 발송 큐 적재 전 검증·승인) 프론트·백엔드 개발 → <a href="#p-mail">프로젝트 보기</a></li>
+<li><strong>2026.07 — 현재, 메일 발송 서비스 신규 개발</strong> (오픈 전, 기존 서비스 운영 병행): <mark><strong>발송 구조 개선(별도 프로세스 분리) 제안</strong></mark>, <mark><strong>트리거 발송 모듈 아키텍처 설계</strong></mark>, Java 21·Spring Boot 3.5 기반 구성, 발송 관련 DB 스키마 설계, 메일 발송 요청 영역(본문 생성, 발송 큐 적재 전 검증·승인) 프론트·백엔드 개발 → <a href="#p-mail">프로젝트 보기</a></li>
 <li><strong>2025.07, 중복 발송 안내 공통 라이브러리</strong> 설계·구현, <mark>5개 서비스 적용</mark> → <a href="#p-lib">프로젝트 보기</a></li>
 <li><strong>2023.09 — 현재, 서비스 운영·개선 및 신규 개발</strong>: 회원 관리, 이벤트, 결제·정산, 카카오 알림톡 연동 운영·개선, RCS 신규 추가(프론트 담당), AI 문자 생성·추천 기능 개발(웹 백엔드·프론트)</li>
 <li><strong>월간 이슈 캘린더 기획 제안</strong>: 이슈 클릭 시 AI 추천 문구가 발송창에 바로 입력되고, 발송 로그로 업종별 인기 이슈 통계를 쌓는 구조 (기획 제안해 서비스 반영 진행 중)</li>
@@ -121,9 +121,9 @@ mark{background:linear-gradient(transparent 55%,#fbe38a 55%);color:inherit;paddi
 </ul></div></div>
 <div class="tl-item fade-in"><div class="tl-dot"></div><div class="tl-body"><div class="tl-header"><span class="tl-company">어썸레이</span><span class="tl-period">2020.10 — 2021.08</span></div><div class="tl-role">공기순환 장비 제조사 · 풀스택 백엔드 · 신입 입사, 1인 개발</div>
 <ul class="tl-list">
-<li>센서 관리, 설비 원격 모니터링, 공기질 대시보드 3개 서비스를 1인 개발·배포·운영 (Spring Boot, React, MongoDB, Jenkins, NCP)</li>
+<li>센서 관리, 설비 원격 모니터링, 공기질 대시보드 3개 서비스를 1인 개발·배포 (Spring Boot, React, MongoDB, Jenkins, NCP)</li>
 <li>대시보드 조회 개선: 카드마다 요청하던 API 5개를 화면 단위 1회 요청으로 통합, 집계 쿼리를 범위 조회에서 day 일치 조회로 바꾸고 day 인덱스 설정해 <mark><strong>집계 4초 → 0.02초</strong></mark></li>
-<li>오픈 전 MongoDB 서버 <mark><strong>CPU 90% → 30%</strong></mark> → <a href="#t-mongo">원인 추적 보기</a>, Jenkins 배포 자동화 → <a href="#t-jenkins">보기</a></li>
+<li>사용자 요청이 없는 상태의 MongoDB 서버 <mark><strong>CPU 90% → 30%</strong></mark> → <a href="#t-mongo">원인 추적 보기</a>, Jenkins 배포 자동화 → <a href="#t-jenkins">보기</a></li>
 </ul></div></div>
 <div class="tl-item fade-in"><div class="tl-dot edu"></div><div class="tl-body"><div class="tl-header"><span class="tl-company">충북대학교</span><span class="tl-period">2014.03 — 2019.02</span></div><div class="tl-role">정보통신공학부 (학사)</div></div></div>
 </div></section>
@@ -134,7 +134,7 @@ mark{background:linear-gradient(transparent 55%,#fbe38a 55%);color:inherit;paddi
 <div class="about-list">
 <div class="about-item fade-in"><div class="about-left"><div class="about-icon">💡</div><div class="about-title">불편하거나 비효율적인 구조가 보이면 먼저 제안합니다</div><div class="about-sub">요구사항에서 멈추지 않고 기획·설계 단계에서 꺼냅니다.</div></div>
 <div class="about-right"><ul>
-<li>게이트웨이로 빠르게 보내야 하는 데몬이 예약 발송 조회까지 맡고 있어, 웹발송과 데몬 사이에 <strong>디스패처를 두는 구조를 제안</strong>해 채택됐습니다. → <a href="#p-mail">메일 발송 서비스</a></li>
+<li>게이트웨이로 빠르게 보내야 하는 발송 서버가 예약 발송 조회까지 맡고 있어, 이 역할을 <strong>별도 프로세스로 분리하는 구조를 제안</strong>해 채택됐습니다. → <a href="#p-mail">메일 발송 서비스</a></li>
 <li>메일 서비스에서 발송건만으로는 트리거·테스트발송 결과를 묶을 수 없어, 상위 개념인 <strong>캠페인을 제안·설계</strong>했습니다. → <a href="#p-mail">메일 발송 서비스</a></li>
 <li>이미지로만 받던 월간 이슈 캘린더를 DB화해, 이슈 클릭 한 번으로 AI 추천 문구가 발송창에 들어가고 업종별 통계까지 쌓이는 기능을 <strong>기획에 제안</strong>했고, 서비스 반영을 진행하고 있습니다.</li>
 <li>프론트·백엔드를 처음 나눠 개발할 때 메신저로 반복되던 소통을 줄이려 <strong>API 문서화를 제안·작성</strong>했습니다. → <a href="#p-sms">문자 발송 서비스 재개발</a></li>
@@ -174,27 +174,29 @@ mark{background:linear-gradient(transparent 55%,#fbe38a 55%);color:inherit;paddi
 <div class="project-stacks"><span class="stack">Java 21</span><span class="stack">Spring Boot 3.5</span><span class="stack">React</span><span class="stack">MariaDB</span><span class="stack">Redis</span><span class="stack">RabbitMQ</span></div>
 <p class="project-desc">개발팀이 기능을 직접 제안하고 기획자는 운영·법적 이슈를 검토하는 방식으로 진행한 신규 서비스입니다. 발송 흐름 전체의 구조 개선을 제안하고 트리거 발송 모듈 아키텍처를 설계했으며, 발송 요청 영역은 기획·설계부터 프론트·백엔드 구현까지 맡았습니다.</p>
 <ul class="project-bullets">
-<li><strong>발송 구조 개선 제안 (디스패처 도입)</strong> — 게이트웨이로 빠르게 보내야 하는 데몬이 예약 발송 조회까지 맡던 구조에서, 웹발송과 데몬 사이에 <mark>디스패처를 두는 구조를 제안해 채택</mark>. 웹은 검증 후 바로 응답하고 데몬은 발송에만 집중</li>
-<li><strong>트리거 발송 모듈 아키텍처 설계</strong> — 발화 감지를 <mark>이벤트형·지연 재확인형·스캔형 3가지로 나눠 설계</mark> (구현은 팀원)</li>
+<li><strong>메일 발송 아키텍처 설계</strong> — ① <mark>발송 구조 개선 제안</mark>: 발송 서버가 맡던 예약 조회와 즉시·예약 분기를 별도 프로세스로 분리해, 웹은 검증 후 바로 응답하고 발송 서버는 게이트웨이 전달에만 집중 ② <mark>트리거 발송 모듈 설계</mark>: 감지 방식 분리, 발송 단위 예약, 웹발송과 같은 공통 검증 모듈 재사용 (구현은 팀원)</li>
 <li><strong>캠페인 개념 제안·설계</strong> — 조건이 맞을 때마다 자동 발송되는 트리거 발송, 여러 번의 테스트발송, 자동저장까지 묶기 위해 <mark>캠페인 – 발송건 – 수신 대상의 3단 구조</mark>로 설계하고, 사용자 상태와 발송 처리 상태를 분리</li>
 <li><strong>발송 요청 검증과 큐 역할 분리</strong> — 서비스 정책 검증은 큐 적재 전에 처리해 즉시 안내하고, 큐 이후는 수신자별 분배만 빠르게 처리</li>
 <li><strong>테스트발송 중 본문 수정 차단</strong> — 테스트 완료 전까지 수정·본발송을 막아 의도치 않은 본문 발송 방지</li>
 </ul>
-<div class="project-results"><span class="result-tag">✓ 디스패처 구조 제안·채택</span><span class="result-tag">✓ 트리거 모듈 아키텍처 설계</span><span class="result-tag">✓ 발송 요청 영역 프론트·백엔드 단독 개발</span><span class="result-tag">✓ Java 21·Spring Boot 3.5 기반 구성</span></div>
+<div class="project-results"><span class="result-tag">✓ 발송 구조 분리 제안·채택</span><span class="result-tag">✓ 트리거 모듈 아키텍처 설계</span><span class="result-tag">✓ 발송 요청 영역 프론트·백엔드 단독 개발</span><span class="result-tag">✓ Java 21·Spring Boot 3.5 기반 구성</span></div>
 <details class="detail"><summary>자세히 보기</summary>
 <ul class="project-bullets">
-<li><strong>왜 디스패처가 필요했나</strong> — 기존 발송 구조는 웹발송 → 데몬 → 게이트웨이였고, 데몬이 예약 발송건을 DB에서 계속 조회해 가져가는 일까지 맡았습니다. 데몬은 게이트웨이로 빠르게 보내는 것이 핵심인데 역할이 섞여 있다고 봤습니다. 예약 발송건을 큐에 넣어 주는 일은 데몬이 아니라 큐 앞단에서 해야 한다고 판단해, 웹발송과 데몬 사이에 디스패처를 한 단계 두는 구조를 제안했습니다.
-<div class="struct">기존  웹발송 → 데몬(예약 조회 + 발송) → 게이트웨이
-변경  웹발송 → 디스패처(즉시·예약, 주소록 여부 분기) → 데몬(발송) → 게이트웨이
-      트리거 모듈 ─┘</div></li>
-<li><strong>디스패처의 역할</strong> — 즉시 발송과 예약 발송, 주소록 발송 여부를 나눠 데몬에 넘깁니다. 웹발송과 트리거 발송 모두 디스패처로 모이게 해, 웹은 검증만 하고 바로 접수 완료를 응답할 수 있습니다.</li>
+<li><strong>왜 프로세스를 분리했나</strong> — 기존 발송 구조는 웹발송 → 발송 서버 → 게이트웨이였고, 발송 서버가 예약 발송건을 DB에서 계속 조회해 가져가는 일까지 맡았습니다. 발송 서버는 게이트웨이로 빠르게 보내는 것이 핵심인데 역할이 섞여 있다고 봤습니다. 예약 발송건을 큐에 넣어 주는 일은 발송 서버가 아니라 큐 앞단에서 해야 한다고 판단해, 웹발송과 발송 서버 사이에 분배 프로세스를 한 단계 두는 구조를 제안했습니다.
+<div class="struct">기존  웹발송 → 발송 서버(예약 조회 + 발송) → 게이트웨이
+변경  웹발송 → 분배 프로세스(즉시·예약, 주소록 여부 분기) → 발송 서버(발송) → 게이트웨이
+      트리거 모듈 ──┘</div></li>
+<li><strong>분배 프로세스의 역할</strong> — 즉시 발송과 예약 발송, 주소록 발송 여부를 나눠 발송 서버에 넘깁니다. 웹발송과 트리거 발송 모두 이 프로세스로 모이게 해, 웹은 검증만 하고 바로 접수 완료를 응답할 수 있습니다.</li>
 <li><strong>설계 중 바꾼 결정: 예약 조회 방식</strong> — 처음에는 예약 발송건을 Redis에 넣어 가져가는 방식을 설계했습니다. 구현 담당자가 성능 테스트를 해 보니 1분 간격으로 DB를 조회해도 데이터 양이 많지 않아 충분하다는 결과가 나와, <mark>DB 조회 방식으로 단순화</mark>했습니다.</li>
-<li><strong>제가 맡은 범위</strong> — 구조 변경은 제가 제안했고, 디스패처와 데몬 개발은 다른 담당자가 맡았습니다. 저는 웹발송 영역을 맡아, 다른 모듈에 영향이 없도록 웹발송 로직은 그대로 두고 발송 요청을 보내는 큐만 디스패처로 바꿨습니다.</li>
-<li><strong>트리거 발송 모듈 설계</strong> — 메일 오픈·클릭 같은 조건이 생기면 사용자가 걸어 둔 메일을 자동 발송하는 기능입니다. 조건이 생기는 방식이 달라 발화 감지를 세 가지로 나눴습니다. 감지 후 발송 요청은 디스패처로 보내 웹발송과 같은 흐름을 타게 했습니다. (구현은 팀원)
+<li><strong>제가 맡은 범위</strong> — 구조 변경은 제가 제안했고, 분배 프로세스와 발송 서버 개발은 다른 담당자가 맡았습니다. 저는 웹발송 영역을 맡아, 다른 모듈에 영향이 없도록 웹발송 로직은 그대로 두고 발송 요청을 보내는 큐만 새 프로세스로 바꿨습니다.</li>
+<li><strong>트리거 발송 모듈 설계</strong> — 메일 오픈·클릭 같은 조건이 생기면 사용자가 걸어 둔 메일을 자동 발송하는 기능입니다. 아키텍처는 제가 설계했고 구현은 팀원이 맡았습니다.</li>
+<li><strong>감지 방식 분리</strong> — 조건이 생기는 방식이 달라 감지 방식을 나눴습니다. 오픈·클릭은 이벤트로 들어오므로 큐에서 바로 소비하고, "안 열었다"는 이벤트로 받을 수 없어 시간을 예약해 두고 재확인합니다. 생일 같은 날짜 기반 조건도 일 배치 방식으로 설계했지만 1차 범위에서는 제외했습니다.
 <div class="struct">이벤트형      오픈·클릭·구독자 추가 → 트래커 이벤트 큐 → 즉시 소비 (지연 없음)
 지연 재확인형 미오픈·미클릭 → 발송 시각+N일 Redis ZSET 예약 → 1분 폴링 → 미오픈자 조회
-스캔형        생일 등 날짜 기반 → 매일 배치로 대상 조회</div></li>
-<li><strong>지연 재확인은 발송 단위 1건으로</strong> — "안 열었다"는 이벤트로 받을 수 없어 시간을 예약해 두고 확인해야 합니다. 같은 발송건은 수신자 모두 발송 시각이 같으므로, 수신자별이 아니라 <mark><strong>발송 단위로 1건만 예약</strong></mark>하도록 설계했습니다. 그래서 수신자가 늘어도 예약 데이터는 늘지 않습니다.</li>
+(설계·1차 제외) 날짜 기반 → 매일 배치로 대상 조회</div></li>
+<li><strong>지연 재확인은 <mark>발송 단위 1건</mark>으로</strong> — 같은 발송건은 수신자 모두 발송 시각이 같으므로, 수신자별이 아니라 발송 단위로 1건만 예약하도록 설계했습니다. 그래서 수신자가 늘어도 예약 데이터는 늘지 않습니다.</li>
+<li><strong>발화 판단</strong> — 트리거 모듈에서 들어온 이벤트가 트리거 조건과 맞는지, 수신자가 필터에 걸리는지, 중복 허용 설정상 다시 보내도 되는지를 확인한 뒤 발화합니다.</li>
+<li><strong>공통 검증 모듈 재사용</strong> — 발송 요청을 위한 새 경로를 만들지 않고, <mark>웹발송과 같은 공통 검증 모듈을 그대로 가져와 쓰게</mark> 했습니다. 모듈 안에는 웹·트리거 분기를 두지 않고 공통 로직만 모아, 검증 정책이 바뀌어도 한 곳만 고치면 됩니다. 이후 분배 프로세스로 넘겨 웹발송과 같은 흐름을 탑니다.</li>
 <li><strong>왜 캠페인이 필요했나</strong> — 처음에는 기존 문자처럼 발송건만으로 구성하는 방법도 생각했습니다. 하지만 메일은 사용자가 만든 발송건이 트리거로 계속 발송되고, 발송 결과에서는 트리거를 여러 발송건이 아니라 하나로 보여줘야 했습니다. 한 캠페인에서 테스트발송을 여러 번 할 수 있어야 했고, 발송 페이지에 들어가자마자 제목과 입력값이 자동저장돼 발송하지 않을 내용도 저장되므로, 발송건과는 다른 상위 개념으로 묶어야 했습니다.</li>
 <li><strong>구조와 상태 분리</strong> — 캠페인은 유형(웹발송, 트리거)과 사용자 액션에 따른 상태를 갖습니다. 예를 들어 발송 요청 전이면 임시저장, 요청이 접수되면 진행중, 발송이 끝나면 완료입니다. 발송건의 상태는 순수하게 발송에 필요한 값으로만 구성해, 사용자가 보는 상태와 발송 처리 상태를 나눴습니다.
 <div class="struct">캠페인 · 유형(웹발송/트리거) · 사용자 액션 기준 상태 · 발송일
@@ -309,14 +311,14 @@ mark{background:linear-gradient(transparent 55%,#fbe38a 55%);color:inherit;paddi
 <div class="project-card fade-in" id="t-mongo"><div class="project-body">
 <div class="project-header"><span class="project-title">MongoDB 서버 CPU 90% 병목 원인 추적</span><span class="project-badge badge-prev">어썸레이</span></div>
 <div class="project-stacks"><span class="stack">MongoDB</span><span class="stack">Linux</span><span class="stack">Cron</span><span class="stack">NCP 모니터링</span></div>
-<p class="project-desc">사용자 쿼리가 없는 오픈 전 서버에서 CPU가 40% → 80% → 90~100%까지 올라 정상 테스트가 어려웠습니다. 모니터링 지표에서 시작해 백그라운드 수집 프로그램까지 범위를 좁혀 원인을 찾고 고쳤습니다.</p>
+<p class="project-desc">사용자 요청이 없는 상태의 서버에서 CPU가 40% → 80% → 90~100%까지 올라 정상 테스트가 어려웠습니다. 모니터링 지표에서 시작해 백그라운드 수집 프로그램까지 범위를 좁혀 원인을 찾고 고쳤습니다.</p>
 <ul class="project-bullets">
 <li><strong>좁혀 간 순서</strong> — NCP 모니터링 → <code>top</code>(mongod가 대부분) → <code>mongotop</code>(컬렉션별 읽기 지연) → 인덱스 유무별 쿼리 시간 비교</li>
 <li><strong>가설 기각과 격리</strong> — 인덱스가 있는 쿼리는 0ms인데도 지연이 컸고 사용자 쿼리가 없는데도 부하가 계속돼, 데이터를 저장하는 프로그램 두 개를 번갈아 꺼 보며 원인 프로그램을 특정(mongod CPU 193% → 약 절반)</li>
 <li><strong>원인과 수정</strong> — 센서 상태 확인(10초 주기)과 시간당 수집 개수 계산이 한 프로그램에서 함께 돌아, 한 시간에 한 번이면 되는 계산이 10초마다 실행. 활성 센서만 갱신하도록 바꾸고, 수집 개수 계산은 cron(매시간)으로 도는 일회성 프로그램으로 분리</li>
 </ul>
 <div class="project-results"><span class="result-tag">✓ CPU 90% → 70% → 30% (NCP 모니터링·top)</span><span class="result-tag">✓ 컬렉션 읽기/쓰기 지연 2~4초대 → 500~10ms (mongotop)</span><span class="result-tag">✓ Disk Write 22KB → 15KB</span></div>
-<p class="project-limit"><strong>한계</strong> — 사용자 쿼리가 없는 오픈 전 서버 기준이라 운영 트래픽에서의 효과는 확인하지 못했습니다.</p>
+<p class="project-limit"><strong>한계</strong> — 사용자 요청이 없는 상태에서 잰 값이라 운영 트래픽에서의 효과는 확인하지 못했습니다.</p>
 </div></div>
 
 <div class="project-card fade-in" id="t-jenkins"><div class="project-body">
