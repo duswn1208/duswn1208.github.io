@@ -6,87 +6,92 @@
 <title>김연주 · Backend Developer</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
 <style>
-:root{--bg:#0f0f13;--bg3:#1e1e28;--accent:#7c6ef5;--accent2:#a78bfa;--text:#e8e8f0;--muted:#888899;--border:rgba(255,255,255,0.08);--card:#1a1a24}
+:root{--bg:#fbfaf7;--paper:#ffffff;--ink:#1c1c1a;--text:#2b2b28;--sub:#55554f;--muted:#8a8a82;--rule:#e4e2dc;--accent:#1d4d6e;--code:#f1efea}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:'Pretendard',-apple-system,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
-nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(15,15,19,0.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:56px}
-.nav-name{font-size:15px;font-weight:600;color:var(--accent2)}
-.nav-links{display:flex;gap:24px}
-.nav-links a{font-size:13px;color:var(--muted);text-decoration:none;transition:color .2s}
-.nav-links a:hover{color:var(--text)}
-.hero{min-height:100vh;display:flex;align-items:center;padding:80px 2rem 4rem;max-width:860px;margin:0 auto}
-.hero-tag{display:inline-block;font-size:12px;font-weight:500;color:var(--accent2);background:rgba(124,110,245,0.12);border:1px solid rgba(124,110,245,0.25);border-radius:20px;padding:4px 12px;margin-bottom:1.5rem}
-.hero h1{font-size:clamp(2.4rem,5vw,3.6rem);font-weight:800;line-height:1.15;letter-spacing:-2px;margin-bottom:1.25rem}
-.hero h1 span{background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-.hero-desc{font-size:1rem;color:var(--muted);max-width:500px;margin-bottom:2rem;line-height:1.8;word-break:keep-all}
-.hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:2rem}
-.chip{font-size:12px;color:var(--muted);background:var(--bg3);border:1px solid var(--border);border-radius:6px;padding:4px 10px}
-.hero-btns{display:flex;gap:12px}
-.btn{display:inline-flex;align-items:center;font-size:14px;font-weight:500;padding:10px 20px;border-radius:8px;text-decoration:none;transition:all .2s}
-.btn-primary{background:var(--accent);color:#fff}
-.btn-primary:hover{background:var(--accent2);transform:translateY(-1px)}
-.btn-secondary{color:var(--text);border:1px solid var(--border)}
-.btn-secondary:hover{border-color:var(--accent);color:var(--accent2)}
-section{padding:5rem 2rem;max-width:860px;margin:0 auto}
-.section-label{font-size:11px;font-weight:600;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:.4rem}
-.section-title{font-size:1.8rem;font-weight:700;letter-spacing:-.5px;margin-bottom:2.5rem}
-.divider{border:none;border-top:1px solid var(--border)}
-.about-list{display:flex;flex-direction:column;gap:2.5rem}
-.about-item{display:grid;grid-template-columns:220px 1fr;gap:2rem;padding-bottom:2.5rem;border-bottom:1px solid var(--border)}
+body{background:var(--bg);color:var(--text);font-family:'Pretendard',-apple-system,'Apple SD Gothic Neo',sans-serif;line-height:1.75;-webkit-font-smoothing:antialiased;font-size:15px}
+a{color:var(--accent)}
+nav{position:sticky;top:0;z-index:100;background:var(--bg);border-bottom:1px solid var(--rule);padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:52px}
+.nav-name{font-size:14px;font-weight:700;color:var(--ink)}
+.nav-links{display:flex;gap:22px}
+.nav-links a{font-size:13px;color:var(--sub);text-decoration:none}
+.nav-links a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.hero{padding:5.5rem 2rem 3.5rem;max-width:820px;margin:0 auto}
+.hero-tag{display:block;font-size:13px;color:var(--muted);margin-bottom:1rem}
+.hero h1{font-size:clamp(1.9rem,4vw,2.6rem);font-weight:700;line-height:1.3;letter-spacing:-1px;color:var(--ink);margin-bottom:1.25rem;word-break:keep-all}
+.hero h1 span{color:var(--ink)}
+.hero h1 br:last-of-type{display:block}
+.hero-desc{font-size:15.5px;color:var(--sub);max-width:620px;margin-bottom:1.5rem;line-height:1.85;word-break:keep-all}
+.hero-chips{display:flex;flex-wrap:wrap;gap:0;margin-bottom:1.75rem;font-size:13.5px;color:var(--sub)}
+.chip{background:none;border:none;padding:0}
+.chip+.chip::before{content:"·";margin:0 .55rem;color:var(--muted)}
+.hero-btns{display:flex;gap:18px;align-items:center}
+.btn{font-size:14px;text-decoration:none}
+.btn-primary{color:var(--paper);background:var(--ink);padding:9px 18px;border-radius:4px}
+.btn-primary:hover{background:var(--accent)}
+.btn-secondary{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.btn-secondary:hover{color:var(--accent)}
+section{padding:3.5rem 2rem;max-width:820px;margin:0 auto}
+.section-label{display:none}
+.section-title{font-size:1.25rem;font-weight:700;color:var(--ink);letter-spacing:-.3px;padding-bottom:.7rem;border-bottom:2px solid var(--ink);margin-bottom:2rem}
+.divider{display:none}
+.about-list{display:flex;flex-direction:column;gap:2rem}
+.about-item{display:grid;grid-template-columns:230px 1fr;gap:2rem;padding-bottom:2rem;border-bottom:1px solid var(--rule)}
 .about-item:last-child{border-bottom:none;padding-bottom:0}
-.about-icon{font-size:1.4rem;margin-bottom:.5rem}
-.about-title{font-size:15px;font-weight:600;color:var(--accent2);margin-bottom:.3rem;word-break:keep-all}
-.about-sub{font-size:12px;color:var(--muted);line-height:1.6;word-break:keep-all}
-ul{list-style:none;display:flex;flex-direction:column;gap:10px}
-.about-right li,.project-bullets li{font-size:14px;color:#b8b8c8;padding-left:1.1rem;position:relative;line-height:1.75;word-break:keep-all}
-.about-right li::before,.project-bullets li::before{content:'—';position:absolute;left:0;color:var(--accent);font-size:11px;top:4px}
-.project-card{background:var(--card);border:1px solid var(--border);border-radius:16px;margin-bottom:1.25rem;transition:border-color .2s,transform .2s}
-.project-card:hover{border-color:rgba(124,110,245,0.3);transform:translateY(-2px)}
-.project-body{padding:1.5rem}
-.project-header{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:8px;margin-bottom:.5rem}
-.project-title{font-size:1.05rem;font-weight:600}
-.project-badge{font-size:11px;font-weight:500;padding:3px 10px;border-radius:20px}
-.badge-current{background:rgba(29,158,117,0.15);color:#1D9E75;border:1px solid rgba(29,158,117,0.3)}
-.badge-prev{background:rgba(124,110,245,0.12);color:var(--accent2);border:1px solid rgba(124,110,245,0.25)}
-.project-stacks{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:1rem}
-.stack{font-size:11px;color:var(--muted);background:var(--bg3);border-radius:4px;padding:2px 8px}
-.project-desc{font-size:13px;color:var(--muted);margin-bottom:1.1rem;line-height:1.75;word-break:keep-all}
-.project-bullets{margin-bottom:1.1rem;gap:8px}
-.project-bullets li{font-size:13px}
-.project-bullets strong{color:var(--text);font-weight:500}
-code{font-size:.9em;background:var(--bg3);padding:1px 5px;border-radius:4px}
-.project-results{display:flex;flex-wrap:wrap;gap:6px;padding-top:1rem;border-top:1px solid var(--border)}
-.result-tag{font-size:12px;font-weight:500;color:#1D9E75;background:rgba(29,158,117,0.08);border:1px solid rgba(29,158,117,0.2);border-radius:6px;padding:4px 10px}
-.project-limit{font-size:12px;color:var(--muted);line-height:1.7;margin-top:.9rem;word-break:keep-all}
-.project-limit strong{color:var(--accent2);font-weight:500}
-.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
-.skill-group{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.25rem}
-.skill-group-title{font-size:13px;font-weight:600;color:var(--accent2);margin-bottom:.75rem}
-.skill-bullets{gap:6px}
-.skill-bullets li{font-size:13px;color:#b8b8c8;padding-left:1.1rem;position:relative;line-height:1.7;word-break:keep-all}
-.skill-bullets li::before{content:'·';position:absolute;left:0;color:var(--accent);font-size:14px}
-.timeline{display:flex;flex-direction:column}
-.tl-item{display:flex;gap:1.25rem;padding-bottom:2rem;position:relative}
-.tl-item:not(:last-child)::before{content:'';position:absolute;left:7px;top:16px;bottom:0;width:1px;background:var(--border)}
-.tl-dot{width:15px;height:15px;border-radius:50%;background:var(--bg3);border:2px solid var(--muted);flex-shrink:0;margin-top:4px}
-.tl-dot.current{background:var(--accent);border-color:var(--accent);box-shadow:0 0 8px rgba(124,110,245,0.5)}
-.tl-dot.edu{border-color:rgba(124,110,245,0.4)}
+.about-icon{display:none}
+.about-title{font-size:15.5px;font-weight:700;color:var(--ink);margin-bottom:.35rem;line-height:1.5;word-break:keep-all}
+.about-sub{font-size:13px;color:var(--muted);line-height:1.6;word-break:keep-all}
+ul{list-style:none;display:flex;flex-direction:column;gap:9px}
+.about-right li,.project-bullets li,.tl-list li,.skill-bullets li{font-size:14.5px;color:var(--text);padding-left:1rem;position:relative;line-height:1.75;word-break:keep-all}
+.about-right li::before,.project-bullets li::before,.tl-list li::before,.skill-bullets li::before{content:'';position:absolute;left:0;top:.78em;width:4px;height:4px;border-radius:50%;background:var(--muted)}
+.about-right a,.tl-list a{color:var(--accent);text-decoration:none;white-space:nowrap}
+.about-right a:hover,.tl-list a:hover{text-decoration:underline}
+strong{font-weight:600;color:var(--ink)}
+.project-card{border-top:1px solid var(--rule);padding-top:1.75rem;margin-bottom:2.25rem;scroll-margin-top:64px}
+.project-card:first-of-type{border-top:none;padding-top:0}
+.project-body{padding:0}
+.project-header{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px 16px;margin-bottom:.35rem}
+.project-title{font-size:1.1rem;font-weight:700;color:var(--ink);letter-spacing:-.2px}
+.project-badge{font-size:13px;color:var(--muted);background:none;border:none;padding:0}
+.badge-current,.badge-prev{background:none;border:none;color:var(--muted)}
+.project-stacks{display:flex;flex-wrap:wrap;margin-bottom:1rem;font-size:13px;color:var(--sub)}
+.stack{background:none;padding:0}
+.stack+.stack::before{content:"·";margin:0 .45rem;color:var(--muted)}
+.project-desc{font-size:14.5px;color:var(--sub);margin-bottom:1rem;line-height:1.8;word-break:keep-all}
+.project-bullets{margin-bottom:1rem}
+.project-bullets ul{margin-top:.5rem;gap:6px}
+.project-bullets ul li{font-size:14px;color:var(--sub)}
+.project-bullets ul li::before{background:none;border:1px solid var(--muted);width:4px;height:4px}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;background:var(--code);padding:1px 5px;border-radius:3px;color:var(--ink)}
+.project-results{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13.5px;color:var(--sub)}
+.result-tag{background:none;border:none;padding:0;color:var(--sub)}
+.project-limit{font-size:13.5px;color:var(--sub);line-height:1.75;margin-top:1rem;padding:.8rem 1rem;background:var(--code);border-radius:4px;word-break:keep-all}
+.project-limit strong{color:var(--ink)}
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.5rem 2rem}
+.skill-group{background:none;border:none;padding:0}
+.skill-group-title{font-size:13px;font-weight:700;color:var(--ink);margin-bottom:.6rem}
+.skill-bullets{gap:4px}
+.timeline{display:flex;flex-direction:column;gap:2rem}
+.tl-item{display:block}
+.tl-dot{display:none}
 .tl-body{flex:1}
-.tl-header{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.tl-company{font-size:15px;font-weight:600}
-.tl-period{font-size:12px;color:var(--muted)}
-.tl-role{font-size:13px;color:var(--muted);margin-top:2px}
-footer{border-top:1px solid var(--border);padding:2rem;text-align:center;font-size:13px;color:var(--muted)}
-footer a{color:var(--accent2);text-decoration:none}
-.fade-in{opacity:0;transform:translateY(20px);transition:opacity .5s,transform .5s}
-.fade-in.visible{opacity:1;transform:none}
-@media(max-width:600px){.about-item{grid-template-columns:1fr;gap:.75rem}.nav-links{gap:14px}}
-@media(prefers-reduced-motion:reduce){.fade-in{opacity:1;transform:none;transition:none}}
-.tl-list{margin-top:.6rem;gap:6px}.tl-list li{font-size:13px;color:#b8b8c8;padding-left:1.1rem;position:relative;line-height:1.75;word-break:keep-all}.tl-list li::before{content:"—";position:absolute;left:0;color:var(--accent);font-size:11px;top:4px}.tl-list a,.about-right a{color:var(--accent2);text-decoration:none}.tl-list a:hover,.about-right a:hover{text-decoration:underline}.more>summary{cursor:pointer;color:var(--accent2);font-size:14px;margin:1.5rem 0 1rem}.more>summary:hover{color:var(--text)}.project-card{scroll-margin-top:72px}
-.tl-list strong{color:var(--text);font-weight:500}
-.struct{margin-top:.7rem;padding:.8rem 1rem;background:var(--bg3);border:1px solid var(--border);border-radius:8px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;line-height:1.8;color:var(--text);white-space:pre-wrap;word-break:keep-all}
-.detail{margin-top:1rem;padding-top:.5rem;border-top:1px solid var(--border)}.detail>summary{cursor:pointer;color:var(--accent2);font-size:13px;padding:.5rem 0}.detail[open]>summary{margin-bottom:.8rem}.detail .project-desc{margin-top:.2rem}
+.tl-header{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px}
+.tl-company{font-size:16px;font-weight:700;color:var(--ink)}
+.tl-period{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.tl-role{font-size:14px;color:var(--sub);margin-top:2px}
+.tl-list{margin-top:.75rem;gap:7px}
+.struct{margin-top:.7rem;padding:.85rem 1rem;background:var(--code);border-radius:4px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;line-height:1.8;color:var(--ink);white-space:pre-wrap;word-break:keep-all;overflow-x:auto}
+.detail{margin-top:1.1rem}
+.detail>summary{cursor:pointer;color:var(--accent);font-size:14px;padding:.3rem 0;list-style-position:inside}
+.detail>summary:hover{text-decoration:underline}
+.detail[open]>summary{margin-bottom:.9rem}
+.more>summary{cursor:pointer;color:var(--accent);font-size:14px;margin:1.5rem 0 1rem}
+footer{border-top:1px solid var(--rule);padding:2rem;text-align:center;font-size:13px;color:var(--muted);max-width:820px;margin:2rem auto 0}
+footer a{color:var(--accent);text-decoration:none}
+.fade-in{opacity:1;transform:none}
+@media(max-width:640px){.about-item{grid-template-columns:1fr;gap:.6rem}.nav-links{gap:12px}.nav-links a{font-size:12px}.hero{padding-top:3.5rem}}
+@media print{nav{display:none}.detail{display:block}}
+mark{background:linear-gradient(transparent 55%,#fbe38a 55%);color:inherit;padding:0 1px}
 </style>
 </head>
 <body>
@@ -94,8 +99,8 @@ footer a{color:var(--accent2);text-decoration:none}
 
 <div class="hero"><div class="fade-in">
 <span class="hero-tag">Backend Developer</span>
-<h1>더 나은 방향을<br>먼저 제안하는<br><span>백엔드 개발자</span></h1>
-<p class="hero-desc">6년차 백엔드 개발자 김연주입니다. 대규모 메시지 발송 서비스를 만들고 운영합니다. 요구사항을 그대로 구현하는 데서 멈추지 않고, 더 효율적인 방향이 보이면 기획 단계에서 먼저 제안합니다.</p>
+<h1>사용자에게 편한 기능,<br>개발자에게 효율적인 구조를<br><span>함께 고민하는 백엔드 개발자</span></h1>
+<p class="hero-desc">6년차 백엔드 개발자 김연주입니다. 대규모 메시지 발송 서비스를 만들고 운영합니다. 불편하거나 비효율적인 구조가 보이면 먼저 제안하고, 제 안이라도 데이터와 리뷰를 보고 더 나은 쪽을 택합니다.</p>
 <div class="hero-chips"><span class="chip">Java 17·21</span><span class="chip">Spring Boot</span><span class="chip">MariaDB</span><span class="chip">Oracle</span><span class="chip">Redis</span><span class="chip">RabbitMQ</span><span class="chip">React</span><span class="chip">MongoDB</span></div>
 <div class="hero-btns"><a href="#projects" class="btn btn-primary">프로젝트 보기</a><a href="mailto:duswn1208@naver.com" class="btn btn-secondary">duswn1208@naver.com</a></div>
 </div></div>
@@ -107,8 +112,8 @@ footer a{color:var(--accent2);text-decoration:none}
 <div class="timeline">
 <div class="tl-item fade-in"><div class="tl-dot current"></div><div class="tl-body"><div class="tl-header"><span class="tl-company">다우기술</span><span class="tl-period">2021.09 — 현재</span></div><div class="tl-role">백엔드 개발자 · 5인 팀 · 문자·카카오·RCS(이미지·버튼을 지원하는 차세대 문자) 대규모 웹 발송 서비스</div>
 <ul class="tl-list">
-<li><strong>2026.07 — 현재, 메일 발송 서비스 신규 개발</strong> (오픈 전, 기존 서비스 운영 병행): Java 21·Spring Boot 3.5 기반 구성, 발송 관련 DB 스키마 설계, 메일 발송 요청 영역(본문 생성, 발송 큐 적재 전 검증·승인) 프론트·백엔드 개발 → <a href="#p-mail">프로젝트 보기</a></li>
-<li><strong>2025.07, 중복 발송 안내 공통 라이브러리</strong> 설계·구현, 5개 서비스 적용 → <a href="#p-lib">프로젝트 보기</a></li>
+<li><strong>2026.07 — 현재, 메일 발송 서비스 신규 개발</strong> (오픈 전, 기존 서비스 운영 병행): <mark><strong>발송 구조 개선(디스패처 도입) 제안</strong></mark>, <mark><strong>트리거 발송 모듈 아키텍처 설계</strong></mark>, Java 21·Spring Boot 3.5 기반 구성, 발송 관련 DB 스키마 설계, 메일 발송 요청 영역(본문 생성, 발송 큐 적재 전 검증·승인) 프론트·백엔드 개발 → <a href="#p-mail">프로젝트 보기</a></li>
+<li><strong>2025.07, 중복 발송 안내 공통 라이브러리</strong> 설계·구현, <mark>5개 서비스 적용</mark> → <a href="#p-lib">프로젝트 보기</a></li>
 <li><strong>2023.09 — 현재, 서비스 운영·개선 및 신규 개발</strong>: 회원 관리, 이벤트, 결제·정산, 카카오 알림톡 연동 운영·개선, RCS 신규 추가(프론트 담당), AI 문자 생성·추천 기능 개발(웹 백엔드·프론트)</li>
 <li><strong>월간 이슈 캘린더 기획 제안</strong>: 이슈 클릭 시 AI 추천 문구가 발송창에 바로 입력되고, 발송 로그로 업종별 인기 이슈 통계를 쌓는 구조 (기획 제안해 서비스 반영 진행 중)</li>
 <li><strong>2022.01 — 2023.08, 문자 발송 서비스 재개발</strong> (PHP → Java/Thymeleaf, 15인): 결제·카카오 도메인 백엔드 → <a href="#p-sms">프로젝트 보기</a></li>
@@ -117,8 +122,8 @@ footer a{color:var(--accent2);text-decoration:none}
 <div class="tl-item fade-in"><div class="tl-dot"></div><div class="tl-body"><div class="tl-header"><span class="tl-company">어썸레이</span><span class="tl-period">2020.10 — 2021.08</span></div><div class="tl-role">공기순환 장비 제조사 · 풀스택 백엔드 · 신입 입사, 1인 개발</div>
 <ul class="tl-list">
 <li>센서 관리, 설비 원격 모니터링, 공기질 대시보드 3개 서비스를 1인 개발·배포·운영 (Spring Boot, React, MongoDB, Jenkins, NCP)</li>
-<li>대시보드 조회 개선: 카드마다 요청하던 API 5개를 화면 단위 1회 요청으로 통합, 집계 쿼리를 범위 조회에서 day 일치 조회로 바꾸고 day 인덱스 설정해 집계 4초 → 0.02초</li>
-<li>오픈 전 MongoDB 서버 CPU 90% → 30% → <a href="#t-mongo">원인 추적 보기</a>, Jenkins 배포 자동화 → <a href="#t-jenkins">보기</a></li>
+<li>대시보드 조회 개선: 카드마다 요청하던 API 5개를 화면 단위 1회 요청으로 통합, 집계 쿼리를 범위 조회에서 day 일치 조회로 바꾸고 day 인덱스 설정해 <mark><strong>집계 4초 → 0.02초</strong></mark></li>
+<li>오픈 전 MongoDB 서버 <mark><strong>CPU 90% → 30%</strong></mark> → <a href="#t-mongo">원인 추적 보기</a>, Jenkins 배포 자동화 → <a href="#t-jenkins">보기</a></li>
 </ul></div></div>
 <div class="tl-item fade-in"><div class="tl-dot edu"></div><div class="tl-body"><div class="tl-header"><span class="tl-company">충북대학교</span><span class="tl-period">2014.03 — 2019.02</span></div><div class="tl-role">정보통신공학부 (학사)</div></div></div>
 </div></section>
@@ -127,23 +132,26 @@ footer a{color:var(--accent2);text-decoration:none}
 <section id="about">
 <p class="section-label">About</p><h2 class="section-title">이런 개발자입니다</h2>
 <div class="about-list">
-<div class="about-item fade-in"><div class="about-left"><div class="about-icon">💡</div><div class="about-title">요구사항에서 멈추지 않고 먼저 제안합니다</div><div class="about-sub">더 나은 방향이 보이면 기획 단계에서 꺼냅니다.</div></div>
+<div class="about-item fade-in"><div class="about-left"><div class="about-icon">💡</div><div class="about-title">불편하거나 비효율적인 구조가 보이면 먼저 제안합니다</div><div class="about-sub">요구사항에서 멈추지 않고 기획·설계 단계에서 꺼냅니다.</div></div>
 <div class="about-right"><ul>
+<li>게이트웨이로 빠르게 보내야 하는 데몬이 예약 발송 조회까지 맡고 있어, 웹발송과 데몬 사이에 <strong>디스패처를 두는 구조를 제안</strong>해 채택됐습니다. → <a href="#p-mail">메일 발송 서비스</a></li>
 <li>메일 서비스에서 발송건만으로는 트리거·테스트발송 결과를 묶을 수 없어, 상위 개념인 <strong>캠페인을 제안·설계</strong>했습니다. → <a href="#p-mail">메일 발송 서비스</a></li>
 <li>이미지로만 받던 월간 이슈 캘린더를 DB화해, 이슈 클릭 한 번으로 AI 추천 문구가 발송창에 들어가고 업종별 통계까지 쌓이는 기능을 <strong>기획에 제안</strong>했고, 서비스 반영을 진행하고 있습니다.</li>
 <li>프론트·백엔드를 처음 나눠 개발할 때 메신저로 반복되던 소통을 줄이려 <strong>API 문서화를 제안·작성</strong>했습니다. → <a href="#p-sms">문자 발송 서비스 재개발</a></li>
 </ul></div></div>
-<div class="about-item fade-in"><div class="about-left"><div class="about-icon">🔁</div><div class="about-title">같은 문제는 다른 서비스까지 찾아 막습니다</div><div class="about-sub">한 곳의 장애를 그곳에서 끝내지 않습니다.</div></div>
+<div class="about-item fade-in"><div class="about-left"><div class="about-icon">🧪</div><div class="about-title">제 안이라도 데이터와 리뷰를 보고 더 나은 쪽을 택합니다</div><div class="about-sub">재현하고 측정한 뒤 결정합니다.</div></div>
+<div class="about-right"><ul>
+<li>예약 발송 조회를 Redis 방식으로 설계했지만, 성능 테스트에서 1분 간격 DB 조회로 충분하다는 결과를 보고 <strong>더 단순한 방식으로 바꿨습니다</strong>. → <a href="#p-mail">메일 발송 서비스</a></li>
+<li>샘플링 해시를 직접 설계·구현했지만 <strong>측정(82ms)</strong> 후 오탐 없는 전체 해시로 결정했습니다. → <a href="#p-lib">공통 라이브러리</a></li>
+<li><code>kill -9</code>로 재현되지 않자 <code>kill -STOP</code>으로 “살아 있지만 응답 못 하는” 상태를 만들어 <strong>장애를 재현</strong>했고, 리뷰에서 지적된 위험은 받아들여 <strong>설정을 번복</strong>했습니다. → <a href="#t-redis">Redis 장애</a></li>
+<li>직접 볼 수 없는 서버 세션은 DBA에게, 재현용 네트워크 차단은 인프라팀에 확인했습니다.</li>
+</ul></div></div>
+<div class="about-item fade-in"><div class="about-left"><div class="about-icon">🔁</div><div class="about-title">문제 하나를 고치면 같은 구조의 서비스까지 함께 막습니다</div><div class="about-sub">한 곳의 문제를 그곳에서 끝내지 않습니다.</div></div>
 <div class="about-right"><ul>
 <li>Redis 장애를 해결한 뒤 팀이 맡은 <strong>유사 서비스 5개의 같은 설정</strong>을 점검했습니다. → <a href="#t-redis">Redis 장애</a></li>
 <li>Oracle 날짜 버그와 같은 패턴을 찾아 <strong>다른 서비스까지 18곳</strong>을 직접 수정했습니다. → <a href="#t-oracle">Oracle 날짜 버그</a></li>
 <li>중복 발송 안내를 서비스마다 따로 만들지 않고 <strong>공통 라이브러리로 만들어 5개 서비스에 직접 적용</strong>했습니다. → <a href="#p-lib">공통 라이브러리</a></li>
-</ul></div></div>
-<div class="about-item fade-in"><div class="about-left"><div class="about-icon">🧪</div><div class="about-title">재현하고 측정한 뒤, 물어서 확인합니다</div><div class="about-sub">추측으로 정하지 않습니다.</div></div>
-<div class="about-right"><ul>
-<li><code>kill -9</code>로 재현되지 않자 <code>kill -STOP</code>으로 “살아 있지만 응답 못 하는” 상태를 만들어 <strong>장애를 재현</strong>했습니다. → <a href="#t-redis">Redis 장애</a></li>
-<li>샘플링 해시를 설계했지만 <strong>측정(82ms)</strong> 후 오탐 없는 전체 해시로 결정했습니다. → <a href="#p-lib">공통 라이브러리</a></li>
-<li>직접 볼 수 없는 서버 세션은 DBA에게, 재현용 네트워크 차단은 인프라팀에 확인했고, 리뷰에서 지적된 위험은 받아들여 <strong>설정을 번복</strong>했습니다.</li>
+<li>충전 결제 금액 위변조 방어를 담당 서비스만이 아니라 <strong>발송 서비스 5개 모두</strong>에 적용했습니다. → <a href="#p-sms">문자 발송 서비스 재개발</a></li>
 </ul></div></div>
 </div></section>
 <hr class="divider">
@@ -162,17 +170,31 @@ footer a{color:var(--accent2);text-decoration:none}
 <p class="section-label">Projects</p><h2 class="section-title">프로젝트</h2>
 
 <div class="project-card fade-in" id="p-mail"><div class="project-body">
-<div class="project-header"><span class="project-title">메일 발송 서비스 — 발송 요청 영역 기획·설계·구현</span><span class="project-badge badge-current">현 직장 · 2026.07 — 현재 · 오픈 전</span></div>
+<div class="project-header"><span class="project-title">메일 발송 서비스 — 발송 아키텍처 설계 · 발송 요청 영역 구현</span><span class="project-badge badge-current">현 직장 · 2026.07 — 현재 · 오픈 전</span></div>
 <div class="project-stacks"><span class="stack">Java 21</span><span class="stack">Spring Boot 3.5</span><span class="stack">React</span><span class="stack">MariaDB</span><span class="stack">Redis</span><span class="stack">RabbitMQ</span></div>
-<p class="project-desc">새로 만드는 메일 발송 서비스에서 발송 요청 영역의 기획·설계부터 프론트·백엔드 구현까지 맡았습니다. 발송 관련 DB 스키마를 설계하고, 본문 생성과 발송 큐 적재 전 검증·승인 흐름을 만들었습니다.</p>
+<p class="project-desc">개발팀이 기능을 직접 제안하고 기획자는 운영·법적 이슈를 검토하는 방식으로 진행한 신규 서비스입니다. 발송 흐름 전체의 구조 개선을 제안하고 트리거 발송 모듈 아키텍처를 설계했으며, 발송 요청 영역은 기획·설계부터 프론트·백엔드 구현까지 맡았습니다.</p>
 <ul class="project-bullets">
-<li><strong>캠페인 개념 제안·설계</strong> — 조건이 맞을 때마다 자동 발송되는 트리거 발송, 여러 번의 테스트발송, 자동저장까지 묶기 위해 캠페인 – 발송건 – 수신 대상의 3단 구조로 설계하고, 사용자 상태와 발송 처리 상태를 분리</li>
+<li><strong>발송 구조 개선 제안 (디스패처 도입)</strong> — 게이트웨이로 빠르게 보내야 하는 데몬이 예약 발송 조회까지 맡던 구조에서, 웹발송과 데몬 사이에 <mark>디스패처를 두는 구조를 제안해 채택</mark>. 웹은 검증 후 바로 응답하고 데몬은 발송에만 집중</li>
+<li><strong>트리거 발송 모듈 아키텍처 설계</strong> — 발화 감지를 <mark>이벤트형·지연 재확인형·스캔형 3가지로 나눠 설계</mark> (구현은 팀원)</li>
+<li><strong>캠페인 개념 제안·설계</strong> — 조건이 맞을 때마다 자동 발송되는 트리거 발송, 여러 번의 테스트발송, 자동저장까지 묶기 위해 <mark>캠페인 – 발송건 – 수신 대상의 3단 구조</mark>로 설계하고, 사용자 상태와 발송 처리 상태를 분리</li>
 <li><strong>발송 요청 검증과 큐 역할 분리</strong> — 서비스 정책 검증은 큐 적재 전에 처리해 즉시 안내하고, 큐 이후는 수신자별 분배만 빠르게 처리</li>
 <li><strong>테스트발송 중 본문 수정 차단</strong> — 테스트 완료 전까지 수정·본발송을 막아 의도치 않은 본문 발송 방지</li>
 </ul>
-<div class="project-results"><span class="result-tag">✓ 발송 요청 영역 프론트·백엔드 단독 개발</span><span class="result-tag">✓ Java 21·Spring Boot 3.5 기반 구성</span></div>
+<div class="project-results"><span class="result-tag">✓ 디스패처 구조 제안·채택</span><span class="result-tag">✓ 트리거 모듈 아키텍처 설계</span><span class="result-tag">✓ 발송 요청 영역 프론트·백엔드 단독 개발</span><span class="result-tag">✓ Java 21·Spring Boot 3.5 기반 구성</span></div>
 <details class="detail"><summary>자세히 보기</summary>
 <ul class="project-bullets">
+<li><strong>왜 디스패처가 필요했나</strong> — 기존 발송 구조는 웹발송 → 데몬 → 게이트웨이였고, 데몬이 예약 발송건을 DB에서 계속 조회해 가져가는 일까지 맡았습니다. 데몬은 게이트웨이로 빠르게 보내는 것이 핵심인데 역할이 섞여 있다고 봤습니다. 예약 발송건을 큐에 넣어 주는 일은 데몬이 아니라 큐 앞단에서 해야 한다고 판단해, 웹발송과 데몬 사이에 디스패처를 한 단계 두는 구조를 제안했습니다.
+<div class="struct">기존  웹발송 → 데몬(예약 조회 + 발송) → 게이트웨이
+변경  웹발송 → 디스패처(즉시·예약, 주소록 여부 분기) → 데몬(발송) → 게이트웨이
+      트리거 모듈 ─┘</div></li>
+<li><strong>디스패처의 역할</strong> — 즉시 발송과 예약 발송, 주소록 발송 여부를 나눠 데몬에 넘깁니다. 웹발송과 트리거 발송 모두 디스패처로 모이게 해, 웹은 검증만 하고 바로 접수 완료를 응답할 수 있습니다.</li>
+<li><strong>설계 중 바꾼 결정: 예약 조회 방식</strong> — 처음에는 예약 발송건을 Redis에 넣어 가져가는 방식을 설계했습니다. 구현 담당자가 성능 테스트를 해 보니 1분 간격으로 DB를 조회해도 데이터 양이 많지 않아 충분하다는 결과가 나와, <mark>DB 조회 방식으로 단순화</mark>했습니다.</li>
+<li><strong>제가 맡은 범위</strong> — 구조 변경은 제가 제안했고, 디스패처와 데몬 개발은 다른 담당자가 맡았습니다. 저는 웹발송 영역을 맡아, 다른 모듈에 영향이 없도록 웹발송 로직은 그대로 두고 발송 요청을 보내는 큐만 디스패처로 바꿨습니다.</li>
+<li><strong>트리거 발송 모듈 설계</strong> — 메일 오픈·클릭 같은 조건이 생기면 사용자가 걸어 둔 메일을 자동 발송하는 기능입니다. 조건이 생기는 방식이 달라 발화 감지를 세 가지로 나눴습니다. 감지 후 발송 요청은 디스패처로 보내 웹발송과 같은 흐름을 타게 했습니다. (구현은 팀원)
+<div class="struct">이벤트형      오픈·클릭·구독자 추가 → 트래커 이벤트 큐 → 즉시 소비 (지연 없음)
+지연 재확인형 미오픈·미클릭 → 발송 시각+N일 Redis ZSET 예약 → 1분 폴링 → 미오픈자 조회
+스캔형        생일 등 날짜 기반 → 매일 배치로 대상 조회</div></li>
+<li><strong>지연 재확인은 발송 단위 1건으로</strong> — "안 열었다"는 이벤트로 받을 수 없어 시간을 예약해 두고 확인해야 합니다. 같은 발송건은 수신자 모두 발송 시각이 같으므로, 수신자별이 아니라 <mark><strong>발송 단위로 1건만 예약</strong></mark>하도록 설계했습니다. 그래서 수신자가 늘어도 예약 데이터는 늘지 않습니다.</li>
 <li><strong>왜 캠페인이 필요했나</strong> — 처음에는 기존 문자처럼 발송건만으로 구성하는 방법도 생각했습니다. 하지만 메일은 사용자가 만든 발송건이 트리거로 계속 발송되고, 발송 결과에서는 트리거를 여러 발송건이 아니라 하나로 보여줘야 했습니다. 한 캠페인에서 테스트발송을 여러 번 할 수 있어야 했고, 발송 페이지에 들어가자마자 제목과 입력값이 자동저장돼 발송하지 않을 내용도 저장되므로, 발송건과는 다른 상위 개념으로 묶어야 했습니다.</li>
 <li><strong>구조와 상태 분리</strong> — 캠페인은 유형(웹발송, 트리거)과 사용자 액션에 따른 상태를 갖습니다. 예를 들어 발송 요청 전이면 임시저장, 요청이 접수되면 진행중, 발송이 끝나면 완료입니다. 발송건의 상태는 순수하게 발송에 필요한 값으로만 구성해, 사용자가 보는 상태와 발송 처리 상태를 나눴습니다.
 <div class="struct">캠페인 · 유형(웹발송/트리거) · 사용자 액션 기준 상태 · 발송일
@@ -183,7 +205,7 @@ footer a{color:var(--accent2);text-decoration:none}
 <li><strong>큐 적재 전 검증</strong> — 메일 HTML의 안전성과 템플릿 구조, 발신 주소 상태, 입력한 변수의 유효성, 글자 수, 승인 대상 여부 같은 서비스 정책을 확인합니다. 서비스 정책이 들어간 검증이라 큐에 넣기 전에 처리하고, 실패하면 즉시 안내해 사용자가 수정 후 다시 보낼 수 있게 했습니다.</li>
 <li><strong>큐 이후의 역할</strong> — 큐 이후는 게이트웨이에 전달하기 전에 수신자별로 펼쳐 주는 역할만 빠르게 하도록 정책 판단을 앞단에 모았습니다.</li>
 <li><strong>테스트발송 중 본문 수정 차단</strong> — 발송건이 본문을 복사하지 않고 참조하는 구조라, 테스트발송 도중 본문을 고치면 수정본이 의도치 않게 나갈 수 있었습니다. 캠페인에 엮인 테스트발송건이 진행 중이면 본문 수정과 본발송 요청을 거부하고, 사용자가 실제 수신을 확인할 수 있도록 테스트발송이 성공한 뒤에 수정할 수 있게 했습니다.</li>
-<li><strong>승인 흐름</strong> — 어드민 승인 없이는 발송할 수 없는 회원의 메일은 어드민이 본문의 스팸성을 확인해 승인하고, 승인 시점에 대기 중이던 발송 요청을 큐에 넣습니다. 너무 늦게 승인된 요청은 본문의 의미가 사라지므로(예: 주말에 보내려던 메일이 평일에 바로 발송) 발송하지 않고 취소합니다.</li>
+<li><strong>승인 흐름</strong> — 승인 기준은 사업팀 정책이고, 저는 이 정책에 맞춰 흐름을 구현했습니다. 어드민 승인 없이는 발송할 수 없는 회원의 메일은 어드민이 본문의 스팸성을 확인해 승인하고, 승인 시점에 대기 중이던 발송 요청을 큐에 넣습니다. 너무 늦게 승인된 요청은 본문의 의미가 사라지므로(예: 주말에 보내려던 메일이 평일에 바로 발송) 발송하지 않고 취소합니다.</li>
 <li><strong>예약 발송 취소</strong> — 예약 건은 큐 이후 DB 폴링으로 시간이 맞으면 요청되므로, 취소 시 캠페인과 발송건 상태를 취소로 바꿔 처리합니다.</li>
 </ul>
 <p class="project-limit"><strong>한계</strong> — 오픈 전이라 운영 결과는 아직 없습니다.</p>
@@ -195,8 +217,8 @@ footer a{color:var(--accent2);text-decoration:none}
 <p class="project-desc">중복 발송 CS 대응으로 전사 발송 전 안내 기획 요청을 받아, 같은 수신자에게 같은 내용을 1시간 안에 다시 보내려 하면 먼저 안내하는 기능을 5개 서비스가 공유하는 라이브러리로 설계·구현했습니다. 팀 5명 중 단독으로 맡았습니다.</p>
 <ul class="project-bullets">
 <li><strong>경계 설계</strong> — 중복 감지는 라이브러리에, 서비스마다 달라질 수 있는 값은 각 서비스에</li>
-<li><strong>측정 기반 결정</strong> — 샘플링을 설계했지만 운영 최대 발송 규모에서 전체 해시 82ms를 측정해 오탐 없는 전체 해시로 설정</li>
-<li><strong>장애 대응</strong> — Redis 장애 시에도 발송은 진행(fail-open)</li>
+<li><strong>측정 기반 결정</strong> — 샘플링을 설계했지만 운영 최대 발송 규모에서 <mark><strong>전체 해시 82ms</strong>를 측정해 오탐 없는 전체 해시로 설정</mark></li>
+<li><strong>장애 대응</strong> — Redis 장애 시에도 발송은 진행(<mark>fail-open</mark>)</li>
 </ul>
 <div class="project-results"><span class="result-tag">✓ 5개 서비스 직접 적용</span><span class="result-tag">✓ 사용자가 두 번 요청해 생기던 CS 크게 감소</span></div>
 <details class="detail"><summary>자세히 보기</summary>
@@ -216,7 +238,7 @@ footer a{color:var(--accent2);text-decoration:none}
 <p class="project-desc">PHP로 운영되던 문자 발송 서비스를 Java/Thymeleaf로 재개발한 15인 프로젝트에서 결제·카카오 도메인 백엔드를 맡았습니다.</p>
 <ul class="project-bullets">
 <li><strong>모바일쿠폰·팩스 종결 처리</strong> — 문자의 가결제·종결 처리 구조를 기반으로 도메인별 과금 규칙을 적용해 백엔드 단독 개발</li>
-<li><strong>부정결제 방어</strong> — 결제 금액을 서버에서만 확정해 PG로 전달하는 구조로 변경, 불일치 시 사용자 정지</li>
+<li><strong>부정결제 방어</strong> — <mark>충전 금액을 서버 enum으로 확정</mark>해 결제 요청에 쓰고, <mark>PG 승인 후 금액 검증</mark>으로 불일치 시 즉시 계정 정지 (발송 서비스 5개 적용)</li>
 <li><strong>카카오 연동·API 명세 제안</strong> — 여러 프론트 개발자가 쓰는 발신프로필 API 문서화를 제안·작성</li>
 </ul>
 <div class="project-results"><span class="result-tag">✓ 결제 금액 서버 확정 구조 적용</span></div>
@@ -224,8 +246,14 @@ footer a{color:var(--accent2);text-decoration:none}
 <ul class="project-bullets">
 <li><strong>가결제·종결 처리란</strong> — 문자는 건당 과금인데, 통신사 결과를 받은 뒤 차감하면 그 사이 잔액이 부족해질 수 있습니다. 그래서 발송 시도 시점에 성공을 가정한 금액을 사용자가 쓰지 못하게 잡아두고(가결제), 통신사 결과를 받으면 성공분만 실제 차감하고 실패분은 돌려주며 잔액·통계를 정리합니다(종결 처리). 예를 들어 10건을 보내 7건이 성공하면 10건분을 잡아뒀다가 7건분만 차감합니다.</li>
 <li><strong>모바일쿠폰·팩스로 확장</strong> — 문자에 있던 이 구조를 바탕으로 모바일쿠폰과 팩스의 종결 처리를 개발했습니다. 건당/장수별 과금, 국내·국제 기준 금액 등 도메인별 규칙을 적용했고, 백엔드 단독 개발 건이라 테스트 코드로 검증했습니다.</li>
-<li><strong>놓친 예외와 바뀐 습관</strong> — 팩스는 장 단위로 과금하는데, 수신번호가 휴대폰번호면 여러 장을 보내도 1장만 성공으로 처리되는 예외가 있었습니다. 이 케이스를 설계에서 놓쳐 운영 후 금전 손실이 생겼고, 이후로는 설계 단계에서 도메인의 예외 케이스를 먼저 하나씩 확인하는 습관이 생겼습니다.</li>
-<li><strong>부정결제 방어</strong> — 클라이언트에서 결제 금액을 조작하는 경우에 대비해 프론트에서 금액을 조정하지 못하게 막고, PG로 보내는 결제 금액은 백엔드가 정한 값만 쓰도록 바꿨습니다. 실결제 금액과의 정합성도 확인해, 맞지 않으면 사용자를 즉시 정지·로그아웃하고 알림을 보내도록 했습니다.</li>
+<li><strong>놓친 예외와 바뀐 습관</strong> — 팩스는 장 단위로 과금하는데, 수신번호가 휴대폰번호면 여러 장을 보내도 1장만 성공으로 처리되는 예외가 있었습니다. 이 케이스를 설계에서 놓쳐 운영 후 금전 손실이 생겼고, 이후로는 <mark>설계 단계에서 도메인의 예외 케이스를 먼저 하나씩 확인하는 습관</mark>이 생겼습니다.</li>
+<li><strong>부정결제 방어</strong> — 다른 서비스에서 프론트 금액을 조작해 낮은 금액으로 결제된 사례가 나와, 담당 서비스의 충전 결제 구조를 점검했습니다. 충전 금액에 따라 보너스 상품권까지 지급되는 결제인데, 클라이언트가 보낸 금액이 그대로 결제 요청에 쓰이는 구조였습니다.
+<ul>
+<li>충전 금액(5만·10만·30만·50만·100만 원 등)을 서버에서 enum으로 관리하고, 결제 요청에는 서버가 정한 금액과 주문번호만 쓰도록 바꿨습니다. 프론트에서도 금액을 조정하지 못하게 막았습니다.</li>
+<li>결제창은 사용자 브라우저에서 열려 그 요청까지 서버가 막을 수는 없으므로, PG 승인 후 실결제 금액과 서버 금액을 비교하는 검증을 추가했습니다.</li>
+<li>금액이 다르면 즉시 계정을 정지·로그아웃하고 알림을 보내 충전 금액을 쓰지 못하게 했습니다. 결제 취소는 운영팀이 사용자를 확인한 뒤 진행하도록 운영팀과 처리 흐름을 맞췄습니다.</li>
+<li>발송 서비스 5개에 모두 적용했고, <mark><strong>적용 후 금액 불일치 사례는 없었습니다</strong></mark>.</li>
+</ul></li>
 <li><strong>카카오 연동·API 명세 제안</strong> — 보통 한 사람이 한 도메인의 프론트·백엔드를 함께 맡았는데, 카카오 연동에서는 처음으로 나눠서 진행했습니다. 협업할 때마다 메신저로 확인하게 되고, 제가 만든 발신프로필 API를 여러 프론트 개발자가 써야 해서 문서화를 제안하고 직접 작성했습니다.</li>
 </ul>
 </details></div></div>
@@ -240,8 +268,8 @@ footer a{color:var(--accent2);text-decoration:none}
 <div class="project-stacks"><span class="stack">Redis Sentinel</span><span class="stack">Lettuce</span><span class="stack">Redisson</span><span class="stack">Tomcat</span></div>
 <p class="project-desc">네트워크 단절 후 Sentinel이 failover했지만 Lettuce를 쓰는 세션·캐시가 새 마스터로 붙지 못해 일정 시간 흰 화면이 노출된 장애입니다.</p>
 <ul class="project-bullets">
-<li><strong>원인</strong> — 응답하지 못하는 마스터 상황을 직접 재현해, <code>autoReconnect</code>가 죽은 마스터에 재연결하며 명령이 쌓이는 것을 확인</li>
-<li><strong>해결</strong> — <code>autoReconnect(false)</code>는 리뷰에서 끊긴 연결이 자동 복구되지 않는 위험이 지적돼 철회, <code>commandTimeout 2s</code> + <code>validateConnection(true)</code>로 자동 복구</li>
+<li><strong>원인</strong> — 응답하지 못하는 마스터 상황을 <mark>직접 재현</mark>해, <code>autoReconnect</code>가 죽은 마스터에 재연결하며 명령이 쌓이는 것을 확인</li>
+<li><strong>해결</strong> — <code>autoReconnect(false)</code>는 리뷰에서 끊긴 연결이 자동 복구되지 않는 위험이 지적돼 철회, <mark><code>commandTimeout 2s</code> + <code>validateConnection(true)</code>로 자동 복구</mark></li>
 <li><strong>재발 방지</strong> — 팀이 맡은 유사 서비스 5개 전체의 같은 설정 점검</li>
 </ul>
 <div class="project-results"><span class="result-tag">✓ kill -STOP 환경에서 자동 복구 재검증 후 운영 반영</span><span class="result-tag">✓ 유사 서비스 5개 점검</span></div>
@@ -262,9 +290,9 @@ footer a{color:var(--accent2);text-decoration:none}
 <div class="project-stacks"><span class="stack">Oracle</span><span class="stack">SQL</span></div>
 <p class="project-desc">정산 금액이 잘못 처리되던 운영 CS입니다. 2025년에는 우연히 정상 동작하다 2026년이 되며 드러난 잠복 버그였습니다.</p>
 <ul class="project-bullets">
-<li><strong>원인</strong> — 운영 로그에서 종료일의 연도가 앞당겨 찍힌 것을 단서로, 서버 세션은 직접 조회할 수 없어 DBA에게 확인을 요청해 앱 세션과 DB 툴 세션의 <code>NLS_DATE_FORMAT</code> 차이를 규명</li>
+<li><strong>원인</strong> — 운영 로그에서 종료일의 연도가 앞당겨 찍힌 것을 단서로, 서버 세션은 직접 조회할 수 없어 DBA에게 확인을 요청해 앱 세션과 DB 툴 세션의 <mark><code>NLS_DATE_FORMAT</code> 차이를 규명</mark></li>
 <li><strong>해결</strong> — 문자열 변환 비교를 날짜 직접 비교로 변경, 세션 설정 통일 요청</li>
-<li><strong>재발 방지</strong> — 같은 패턴 18곳을 다른 서비스까지 직접 수정</li>
+<li><strong>재발 방지</strong> — <mark><strong>같은 패턴 18곳</strong>을 다른 서비스까지 직접 수정</mark></li>
 </ul>
 <div class="project-results"><span class="result-tag">✓ 본 서비스 9곳 + 같은 팀 다른 서비스 9곳 직접 수정</span></div>
 <details class="detail"><summary>자세히 보기</summary>
